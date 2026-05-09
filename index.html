@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Bean Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="brand">The Cozy Bean</div>
+            <a href="#" class="toggle-button">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </a>
+            <div class="navbar-links">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#special">Daily Special</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Welcome to The Cozy Bean</h1>
+                <p>Your perfect spot for delicious coffee and good vibes.</p>
+                <button class="order-now-btn">Order Now</button>
+            </div>
+        </section>
+
+        <section id="menu" class="content-section">
+            <h2>Our Delicious Menu</h2>
+            <div class="menu-items-grid">
+                <div class="menu-item">
+                    <h3>Espresso</h3>
+                    <p>Rich and strong.</p>
+                    <p class="price">Rs. 300</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Latte</h3>
+                    <p>Creamy and dreamy.</p>
+                    <p class="price">Rs. 450</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Cappuccino</h3>
+                    <p>Foamy perfection.</p>
+                    <p class="price">Rs. 400</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Croissant</h3>
+                    <p>Buttery and flaky.</p>
+                    <p class="price">Rs. 350</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Muffin</h3>
+                    <p>Freshly baked daily.</p>
+                    <p class="price">Rs. 300</p>
+                </div>
+                <div class="menu-item">
+                    <h3>Tea</h3>
+                    <p>Selection of fine teas.</p>
+                    <p class="price">Rs. 250</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="special" class="content-section dynamic-content-section">
+            <h2>Today's Special!</h2>
+            <div class="special-display">
+                <p id="daily-special-text">Check back for our rotating daily special!</p>
+                <img id="daily-special-image" src="https://images.unsplash.com/photo-1511920170033-fd1b463de634?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNjVlMjJ8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBzZXJ2aWNlJTIwZGFpbHklMjBzZWNpYWx8ZW58MHx8fHwxNjk5MjQxMjQ5&ixlib=rb-4.0.3&q=80&w=400" alt="Daily Coffee Special Image">
+            </div>
+            <div class="special-buttons">
+                <button data-special="1">Monday Boost</button>
+                <button data-special="2">Tuesday Treat</button>
+                <button data-special="3">Wednesday Wake-Up</button>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2>Get in Touch!</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <div class="error-message" id="name-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="error-message" id="email-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="order">Your Order / Message:</label>
+                    <textarea id="order" name="order" rows="5" required></textarea>
+                    <div class="error-message" id="order-error"></div>
+                </div>
+                <button type="submit" class="submit-btn">Send It!</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Cozy Bean. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
